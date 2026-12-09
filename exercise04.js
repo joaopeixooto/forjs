@@ -32,7 +32,7 @@ for (let degrau = 0; degrau < N; degrau++) {
 }
 
 // 22.
-let word = "radar"//prompt("Digite uma palavra: ");
+let word = prompt("Digite uma palavra: ");
 let reverseWord = "";
 
 for (let l = word.length - 1; l >= 0; l--) {
@@ -135,7 +135,7 @@ for (let r = 1; r <= months; r++) {
     current += deposit + (0.005*current);
     console.log(`${r}° mês: R$${(current).toFixed(2)}`);
 }
-console.log(`Juros acumuládos é de R$${(current - (deposit * 12)).toFixed(2)}`);
+console.log(`Juros acumulados é de R$${(current - (deposit * months)).toFixed(2)}`);
 
 // 25.
 let numberVotes = Number(prompt("Digite o número de votos: "));
